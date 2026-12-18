@@ -5,3 +5,6 @@ scikit-learn
 joblib
 matplotlib
 seaborn
+pytesseract
+Pillow
+openpyxl
